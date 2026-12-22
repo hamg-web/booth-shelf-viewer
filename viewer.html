@@ -203,8 +203,6 @@ function render(){
       if(!b.releaseDate)return -1;
       return b.releaseDate.localeCompare(a.releaseDate);
     });
-  } else if(curCat==='all'){
-    fil.sort(function(a,b){return CAT.indexOf(a.category)-CAT.indexOf(b.category);});
   }
   document.getElementById('cnt').textContent=fil.length+'개';
   renderTagChips();
