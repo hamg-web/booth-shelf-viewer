@@ -475,9 +475,6 @@ function render(){
       if(!b.releaseDate) return -1;
       return b.releaseDate.localeCompare(a.releaseDate);
     });
-  } else if(curCat==='all'){
-    // 전체 보기 + 추가순 → 카테고리 순서로 그룹핑
-    fil.sort((a,b)=>CAT_ORDER.indexOf(a.category)-CAT_ORDER.indexOf(b.category));
   }
 
   // 검색 필터
